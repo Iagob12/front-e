@@ -1,0 +1,237 @@
+.tarefas-container {
+    position: relative;
+    display: flex;
+    background-image: url("../../assets/Tarefas/tarefas-img.png");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    justify-content: center;
+    align-items: center;
+    gap: 350px;
+    color: white;
+    font-size: 2rem;
+    overflow: hidden;
+}
+
+.tarefas-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.tarefas-header p{
+    font-size: 1rem;
+    text-transform: none;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+.lista-tarefas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 0px;
+    gap: 25px;
+}
+
+.card-tarefa{
+    display: flex;
+    padding: 20px;
+    border-radius: 15px;
+    background: #f2f2f2;
+    gap: 150px;
+    align-items: center;
+}
+
+.btn-disponiveis {
+    border: none;
+    border-radius: 15px;
+    background: #b20000;
+    color: white;
+    font-size: 1rem;
+    padding: 10px;
+}
+
+.agenda{
+    background: #f2f2f2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding-bottom: 150px;
+}
+
+.selecao-aula{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 50px 0px;
+}
+
+.admin-actions {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.btn-admin {
+    background-color: #b20000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.form-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.form-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-buttons button[type="button"] {
+    background-color: #ccc;
+}
+
+.form-buttons button[type="submit"] {
+    background-color: #b20000;
+    color: white;
+}
+
+.tarefa-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.admin-buttons-aula {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.btn-edit, .btn-delete {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.btn-edit {
+    color: #0066cc;
+    background-color: rgba(0, 102, 204, 0.1);
+}
+
+.btn-delete {
+    color: #cc0000;
+    background-color: rgba(204, 0, 0, 0.1);
+}
+
+.card-agenda {
+    position: relative;
+}
+
+.selecao-aula button{
+    border: none;
+    color: #808080;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 5px 15px;
+    border-bottom: 3px solid transparent;
+}
+
+.selecao-aula button.active {
+    color: #b20000;
+    border-bottom: 3px solid #b20000;
+}
+
+.card-agenda{
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 15px;
+}
+
+.detalhes-aula p{
+    font-size: 1.25rem;
+    padding: 10px;
+}
+

@@ -1,0 +1,27 @@
+.subscribe-button {
+    background-color: #FF5C00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-button:hover {
+    background-color: #E65100;
+}
+
+.success-message {
+    color: #4CAF50;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.error-message {
+    color: #F44336;
+    font-weight: bold;
+    margin-top: 10px;
+}
